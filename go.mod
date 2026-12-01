@@ -5,7 +5,7 @@ go 1.25.8
 require (
 	emperror.dev/errors v0.8.1
 	github.com/onsi/ginkgo/v2 v2.29.0
-	github.com/onsi/gomega v1.40.0
+	github.com/onsi/gomega v1.41.0
 	github.com/zncdatadev/operator-go v0.13.0
 	k8s.io/api v0.35.4
 	k8s.io/apimachinery v0.35.4
