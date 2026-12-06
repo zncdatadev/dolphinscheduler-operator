@@ -294,7 +294,3 @@ type RoleGroupSpec struct {
 type ConfigSpec struct {
 	*commonsv1alpha1.RoleGroupConfigSpec `json:",inline"`
 }
-
-func init() {
-	SchemeBuilder.Register(&DolphinschedulerCluster{}, &DolphinschedulerClusterList{})
-}
