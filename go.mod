@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	emperror.dev/errors v0.8.1
 	github.com/onsi/ginkgo/v2 v2.29.0
-	github.com/onsi/gomega v1.41.0
+	github.com/onsi/gomega v1.44.0
 	github.com/zncdatadev/operator-go v0.13.0
 	k8s.io/api v0.37.3
 	k8s.io/apimachinery v0.37.3
