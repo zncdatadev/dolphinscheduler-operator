@@ -262,6 +262,7 @@ endef
 
 # Tool Versions
 KIND_K8S_VERSION ?= 1.35.0
+PRODUCT_VERSION ?= 3.2.2
 CHAINSAW_VERSION ?= v0.2.15
 
 KIND_IMAGE ?= kindest/node:v${KIND_K8S_VERSION}
