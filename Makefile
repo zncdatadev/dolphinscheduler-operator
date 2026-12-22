@@ -261,7 +261,7 @@ endef
 ##@ Chainsaw-E2E
 
 # Tool Versions
-KIND_K8S_VERSION ?= 1.35.0
+KIND_K8S_VERSION ?= 1.37.0
 PRODUCT_VERSION ?= 3.2.2
 CHAINSAW_VERSION ?= v0.2.15
 
@@ -292,6 +292,9 @@ setup-chainsaw-cluster: ## Set up a Kind cluster for e2e tests if it does not ex
 			echo "Creating Kind cluster '$(CHAINSAW_CLUSTER)'..."; \
 			$(KIND) create cluster --name $(CHAINSAW_CLUSTER) --image $(KIND_IMAGE) --kubeconfig $(CHAINSAW_KUBECONFIG) ;; \
 	esac
+	@actual=$$(KUBECONFIG="$(CHAINSAW_KUBECONFIG)" kubectl version -o json | python3 -c 'import json,sys; print(json.load(sys.stdin)["serverVersion"]["gitVersion"])') && \
+		echo "Kubernetes serverVersion: $$actual (expected v$(KIND_K8S_VERSION))" && \
+		test "$$actual" = "v$(KIND_K8S_VERSION)"
 
 	@if [ -n "$(strip $(OPERATOR_DEPENDS))" ]; then \
 		echo "Installing operator dependencies..."; \
