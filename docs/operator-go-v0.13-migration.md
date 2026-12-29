@@ -57,11 +57,3 @@ S3 and LDAP SecretClass credentials are read into process environment variables 
 startup. The current secret-operator/operator-go lifecycle does not provide an event-to-rollout
 contract for SecretClass backend rotation, so rotate those credentials together with an explicit
 restart of the affected role-group StatefulSets; hot rotation is not claimed by this migration.
-
-## Maintainer acceptance
-
-`make framework-upgrade-e2e` automates a fresh-cluster Gen2b to Gen3 to Gen2b round trip. It
-records normalized resource snapshots, REST workflow evidence, database state, RBAC, Job
-identity, and worker PVC data/identity under `target/upgrade-evidence`. The dependency charts and
-test client image are digest locked. This is a destructive, long-running kind test and must use a
-dedicated cluster.
