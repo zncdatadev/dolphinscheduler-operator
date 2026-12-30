@@ -81,11 +81,3 @@ distributed under the License is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
-
-## Image version migration
-
-**Breaking change in 0.5.0.** Rename `spec.image.koobdoopVersion` to
-`spec.image.kubedoopVersion` in your manifests before upgrading the CRD.
-The old spelling has no alias. Record existing pins before replacing the schema
-and reapply the corrected manifests after the upgrade. Omit the field to follow
-the operator build. An explicit `spec.image.custom` takes precedence.
