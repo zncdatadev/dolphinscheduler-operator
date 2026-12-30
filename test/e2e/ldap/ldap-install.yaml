@@ -209,7 +209,7 @@ spec:
       restartPolicy: Never
       initContainers:
       - name: init-data-files
-        image: (join('', ['quay.io/zncdatadev/tools:1.0.0-kubedoop', ($values.kubedoop_version)]))
+        image: quay.io/zncdatadev/tools:1.0.0-kubedoop0.0.0-dev
         command:
         - /bin/bash
         - -c
