@@ -1270,7 +1270,7 @@ spec:
                 properties:
                   custom:
                     type: string
-                  koobdoopVersion:
+                  kubedoopVersion:
                     type: string
                   productVersion:
                     type: string

@@ -127,8 +127,7 @@ func (r *DolphinschedulerCluster) VectorAggregatorConfigMapName() string {
 	return r.Spec.ClusterConfig.VectorAggregatorConfigMapName
 }
 
-// toCommonsImage adapts the product image spec (which keeps the historical `koobdoopVersion`
-// json tag for CRD compatibility) to the commons ImageSpec.
+// toCommonsImage maps the product image fields to the SDK.
 func (s *ImageSpec) toCommonsImage() *commonsv1alpha1.ImageSpec {
 	if s == nil {
 		return nil

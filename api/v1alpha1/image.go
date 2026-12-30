@@ -19,7 +19,7 @@ type ImageSpec struct {
 	Repo string `json:"repo,omitempty"`
 
 	// +kubebuilder:validation:Optional
-	KubedoopVersion string `json:"koobdoopVersion,omitempty"`
+	KubedoopVersion string `json:"kubedoopVersion,omitempty"`
 
 	// +kubebuilder:validation:Optional
 	ProductVersion string `json:"productVersion,omitempty"`
