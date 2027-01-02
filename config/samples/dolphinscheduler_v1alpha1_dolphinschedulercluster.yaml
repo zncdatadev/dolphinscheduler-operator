@@ -9,6 +9,9 @@ metadata:
     app.kubernetes.io/created-by: dolphinscheduler-operator
   name: dolphinschedulercluster-sample
 spec:
+  # To pin the platform version, uncomment the following lines.
+  # image:
+  #   kubedoopVersion: "0.5.0"
   clusterConfig:
     zookeeperConfigMapName: "zookeeper-discovery"
     database:
